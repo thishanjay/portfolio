@@ -27,23 +27,23 @@ const Projects = () => {
   return (
     <section
       id="projects"
-      className="bg-gray-50/80 px-10 pt-10 pb-10 dark:bg-gray-900/80"
+      className="bg-gray-50/80 px-4 pt-8 pb-8 dark:bg-gray-900/80 sm:px-6 sm:pt-10 sm:pb-10 lg:px-10"
     >
-      <h1 className="text-center text-4xl font-bold text-gray-900 dark:text-white">
+      <h1 className="text-center text-3xl font-bold text-gray-900 dark:text-white sm:text-4xl">
         Featured Projects
       </h1>
-      <p className="mt-2 text-center text-lg text-gray-600 dark:text-gray-400">
+      <p className="mt-2 text-center text-base text-gray-600 dark:text-gray-400 sm:text-lg">
         Checkout some of my recent work
       </p>
-      <div className="mt-6 grid gap-8 px-5 sm:grid-cols-2 md:grid-cols-3">
+      <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-8 sm:px-5 md:grid-cols-3">
         {projects.map((project, index) => (
           <a
             key={index}
             href={project.link}
             target="_blank"
-            className="group rounded-2xl border border-gray-200 bg-white/90 p-5 shadow-sm transition hover:bg-gray-50 dark:border-white/10 dark:bg-gray-900/70 dark:hover:bg-gray-800/70"
+            className="group min-w-0 rounded-2xl border border-gray-200 bg-white/90 p-4 shadow-sm transition hover:bg-gray-50 dark:border-white/10 dark:bg-gray-900/70 dark:hover:bg-gray-800/70 sm:p-5"
           >
-            <div className="relative mb-4 h-40 w-full overflow-hidden rounded-xl">
+            <div className="relative mb-4 h-44 w-full overflow-hidden rounded-xl sm:h-40">
               <Image
                 src={project.image}
                 alt={project.title}
@@ -62,7 +62,7 @@ const Projects = () => {
           </a>
         ))}
       </div>
-      <div className="mt-10 flex justify-center">
+      <div className="mt-8 flex justify-center sm:mt-10">
         <Link href="/projects">
           <button className="group flex items-center gap-2 rounded-2xl border border-gray-300 px-5 py-2 text-gray-700 transition hover:bg-gray-100 dark:border-white/20 dark:text-gray-300 dark:hover:bg-white/10">
             View all projects
