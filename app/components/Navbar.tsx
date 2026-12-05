@@ -6,8 +6,8 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="mx-30 rounded-3xl border border-gray-200 bg-white/80 backdrop-blur dark:border-gray-800 dark:bg-gray-900/80">
-      <div className="mx-10 flex items-center justify-between p-4">
+    <div className="mx-4 sm:mx-6 md:mx-10 lg:mx-30 rounded-3xl border border-gray-200 bg-white/80 backdrop-blur dark:border-gray-800 dark:bg-gray-900/80">
+      <div className="relative mx-2 sm:mx-4 md:mx-6 flex items-center justify-between p-4">
         <a
           href="/"
           className="text-xl font-semibold text-gray-900 dark:text-white"
@@ -25,9 +25,7 @@ const Navbar = () => {
         </div>
 
         <div
-          className={`absolute right-4 top-16 flex flex-col rounded-2xl border border-gray-200 bg-white p-4 shadow-lg transition-all duration-300 md:static md:flex md:flex-row md:gap-4 md:border-0 md:bg-transparent md:p-0 md:shadow-none ${
-            isOpen ? "block" : "hidden"
-          } md:flex`}
+          className={`${isOpen ? "flex" : "hidden"} absolute right-0 top-full z-50 mt-2 flex-col gap-3 rounded-2xl border border-gray-200 bg-white p-4 shadow-lg dark:border-gray-800 dark:bg-gray-900 md:static md:mt-0 md:flex md:flex-row md:gap-4 md:border-0 md:bg-transparent md:p-0 md:shadow-none`}
         >
           <a
             href="about"

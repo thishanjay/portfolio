@@ -15,7 +15,7 @@ const Hero = () => {
     <section className="flex h-full items-center justify-center px-6 pb-20 pt-10">
       <div className="mt-20 mb-10 flex max-w-5xl flex-col items-center gap-12 md:flex-row">
         <Image
-          src="/portfolio.png"
+          src="/portfolio.jpeg"
           width={300}
           height={300}
           alt="My photo"
