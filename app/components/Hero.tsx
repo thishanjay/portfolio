@@ -12,14 +12,14 @@ import { SlCallEnd } from "react-icons/sl";
 
 const Hero = () => {
   return (
-    <section className="flex h-full items-center justify-center px-6 pb-20 pt-10">
-      <div className="mt-20 mb-10 flex max-w-5xl flex-col items-center gap-12 md:flex-row">
+    <section className="flex h-full items-center justify-center px-6 pb-6 md:pt-10 md:pb-10">
+      <div className="mt-10 mb-10 flex max-w-5xl flex-col items-center gap-12 md:mt-20 md:flex-row">
         <Image
           src="/portfolio.jpeg"
-          width={300}
-          height={300}
+          width={400}
+          height={400}
           alt="My photo"
-          className="rounded-full object-cover shadow-lg"
+          className="h-64 w-64 rounded-full object-cover shadow-lg md:h-80 md:w-80"
           priority
         />
 
@@ -35,7 +35,7 @@ const Hero = () => {
             CSS, and backend technologies. Currently pursuing an Honours degree
             in Computer Science at the University of Peradeniya.
           </p>
-          <div className="flex flex-wrap gap-4">
+          <div className="flex flex-wrap justify-center gap-4 md:justify-start">
             <Link
               href="#projects"
               className="group flex w-44 items-center justify-center gap-2 rounded-2xl border border-gray-300 bg-gray-900 px-4 py-3 text-white transition hover:bg-gray-700 dark:border-gray-700 dark:bg-white dark:text-black dark:hover:bg-gray-200"
@@ -55,7 +55,7 @@ const Hero = () => {
               Resume
             </a>
           </div>
-          <div className="flex flex-wrap gap-4">
+          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 md:justify-start mt-4">
             <a
               href="https://github.com/thishanjay"
               target="_blank"

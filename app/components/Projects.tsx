@@ -27,7 +27,7 @@ const Projects = () => {
   return (
     <section
       id="projects"
-      className="bg-gray-50/80 px-10 pt-20 pb-10 dark:bg-gray-900/80"
+      className="bg-gray-50/80 px-10 pt-10 pb-10 dark:bg-gray-900/80"
     >
       <h1 className="text-center text-4xl font-bold text-gray-900 dark:text-white">
         Featured Projects
