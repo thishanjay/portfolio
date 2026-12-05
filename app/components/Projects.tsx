@@ -2,24 +2,24 @@ import Image from "next/image";
 import Link from "next/link";
 import { MdKeyboardDoubleArrowRight } from "react-icons/md";
 
-const projects = [
+export const projects = [
   {
-    title: "Portfolio Website",
-    description: "Personal portfolio built with Next.js & Tailwind",
-    image: "/projects/portfolio 11.01.03 AM.png",
+    title: "GRADIFY",
+    description: "The GPA Calculator - Gradify is a responsive GPA and CGPA calculator for University of Peradeniya students, with grade tracking, saved results, and CSV export.",
+    image: "/projects/gradify.png",
+    link: "https://www.mygpacalculator.online/",
+  },
+  {
+    title: "CareBridge",
+    description: "CareBridge is a mental health support platform with a web app and API for counselling access, bookings, session history, and emergency alerts. It supports login, including Google sign-in, and real-time communication features.",
+    image: "/projects/carebridge.png",
     link: "#",
   },
   {
-    title: "ML Disease Predictor",
-    description: "Machine learning model for medical prediction",
-    image: "/projects/ml.png",
-    link: "#",
-  },
-  {
-    title: "Random country picker",
-    description: "Randomly picks country and it's capital",
-    image: "/projects/rcncp.png",
-    link: "https://random-country-and-capital-picker.vercel.app/",
+    title: "Rebuild Peradeniya - Donation Website",
+    description: "The official Information and donation portal for the University of Peradeniya after the Ditwah Floods in Nov 2025",
+    image: "/projects/rebuild-pera.png",
+    link: "https://donation.pdn.ac.lk//index.php",
   },
 ];
 
@@ -40,6 +40,7 @@ const Projects = () => {
           <a
             key={index}
             href={project.link}
+            target="_blank"
             className="group rounded-2xl border border-gray-200 bg-white/90 p-5 shadow-sm transition hover:bg-gray-50 dark:border-white/10 dark:bg-gray-900/70 dark:hover:bg-gray-800/70"
           >
             <div className="relative mb-4 h-40 w-full overflow-hidden rounded-xl">
