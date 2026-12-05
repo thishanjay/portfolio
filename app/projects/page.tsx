@@ -4,12 +4,7 @@ import { projects } from "../components/Projects";
 const ProjectsPage = () => {
   return (
     <section className="bg-gray-50/80 px-10 pt-10 pb-10 dark:bg-gray-900/80">
-      <h1 className="text-center text-4xl font-bold text-gray-900 dark:text-white">
-        Projects
-      </h1>
-      <p className="mt-2 text-center text-lg text-gray-600 dark:text-gray-400">
-        Checkout some of my recent work
-      </p>
+      
       <div className="mt-6 grid gap-8 px-5 sm:grid-cols-2 md:grid-cols-3">
         {projects.map((project) => (
           <a
