@@ -21,7 +21,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${ibmPlexMono.className} antialiased m-4`}>
+      <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      </head>
+      <body className={`${ibmPlexMono.className} antialiased m-2 sm:m-3 md:m-4`}>
         <Navbar />
         <main>{children}</main>
         <Footer />

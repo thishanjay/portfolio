@@ -3,7 +3,7 @@ import { Typewriter } from "react-simple-typewriter";
 
 export default function RoleCarousel() {
   return (
-    <p className="text-xl font-bold text-gray-700 dark:text-gray-300">
+    <p className="text-base sm:text-lg md:text-xl font-bold text-gray-700 dark:text-gray-300">
       <Typewriter
         words={[
           "Full-Stack Developer",
@@ -19,4 +19,4 @@ export default function RoleCarousel() {
       />
     </p>
   );
-}
+};

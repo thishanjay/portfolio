@@ -1,9 +1,9 @@
-import React from 'react'
+import TechinalSkills from '../components/TechinalSkills'
 
 const page = () => {
   return (
     <div>
-      <div className=''>Skills</div>
+      <TechinalSkills />
     </div>
   )
 }
