@@ -5,7 +5,7 @@ const ProjectsPage = () => {
   const sortedProjects = [...projects].sort((a, b) => a.order - b.order);
 
   return (
-    <section className="bg-gray-50/80 px-4 pt-6 pb-6 dark:bg-gray-900/80 sm:px-6 sm:pt-8 sm:pb-8 md:px-10 md:pt-10 md:pb-10 mt-4">
+    <section className="relative z-0 bg-gray-50/80 px-4 pt-6 pb-6 dark:bg-gray-900/80 sm:px-6 sm:pt-8 sm:pb-8 md:px-10 md:pt-10 md:pb-10 mt-4">
       <div className="mt-4 sm:mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 md:grid-cols-3 md:gap-8 sm:px-2 md:px-5">
         {sortedProjects.map((project) => (
           <a
