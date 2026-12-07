@@ -15,9 +15,17 @@ export default function Page() {
         <br />
         I’m a fast learner and naturally curious, which drives me to
         continuously improve and build side projects that solve real problems.
-        One project I’m particularly proud of is rebuilding the University of
-        Peradeniya website with a focus on usability and modern design. I
-        believe technology should be used to make the world a better place.
+        One project I’m particularly proud of is{" "}
+        <a
+          href="https://donation.pdn.ac.lk/index.php"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline underline-offset-4 hover:opacity-80 transition"
+        >
+          rebuilding the University of Peradeniya website
+        </a>{" "}
+        with a focus on usability and modern design. I believe technology should
+        be used to make the world a better place.
         <br />
         <br />
         Outside of coding, I enjoy playing basketball and drawing, which help
@@ -35,7 +43,9 @@ export default function Page() {
       <div className="mx-2 sm:mx-4 md:m-10 mt-4 sm:mt-6 grid grid-cols-1 gap-4 sm:gap-6 md:grid-cols-2">
         <div className="rounded-3xl border border-gray-200 bg-white p-4 sm:p-5 md:p-6 shadow-sm dark:border-white/5 dark:bg-gray-900">
           <h3 className="text-base sm:text-lg font-bold">Undergraduate</h3>
-          <p className="text-sm sm:text-base font-bold">BSc. (Honours) in Computer Science</p>
+          <p className="text-sm sm:text-base font-bold">
+            BSc. (Honours) in Computer Science
+          </p>
           <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-400">
             University of Peradeniya
           </p>

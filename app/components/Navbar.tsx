@@ -34,10 +34,10 @@ const Navbar = () => {
             [About]
           </a>
           <a
-            href="skills"
+            href="services"
             className="text-sm sm:text-base text-gray-700 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition"
           >
-            [Skills]
+            [Services]
           </a>
           <a
             href="projects"
